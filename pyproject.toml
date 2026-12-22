@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deck-checker"
+version = "0.1.0"
+description = "Find off-brand colors, fonts and stretched images in a PowerPoint file"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+deck-check = "deck_check:main"
+
+[tool.setuptools]
+py-modules = ["deck_check"]
+package-dir = { "" = "skills/deck-checker/scripts" }

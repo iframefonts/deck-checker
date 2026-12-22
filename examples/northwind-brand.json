@@ -1,0 +1,10 @@
+{
+  "name": "Northwind",
+  "colors": {
+    "orange": "#FF6B00",
+    "ink": "#1B1F3B",
+    "sand": "#FFF4E8",
+    "white": "#FFFFFF"
+  },
+  "fonts": ["Inter"]
+}
