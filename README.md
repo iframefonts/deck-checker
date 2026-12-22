@@ -97,4 +97,8 @@ If you keep your brand in [Sinqlo](https://sinqlo.com/), use the DESIGN.md or JS
 uv run --with pytest --with python-pptx --with pillow pytest
 ```
 
+## Support
+
+Questions or a wrong result? Email [info@sinqlo.com](mailto:info@sinqlo.com). Please don't send confidential decks.
+
 Made by [Sinqlo](https://sinqlo.com/). MIT license.
